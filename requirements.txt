@@ -1,5 +1,5 @@
 ablog
-docutils==0.16
+docutils==0.23.1
 myst_nb
 MyST-Parser
 pydata-sphinx-theme
